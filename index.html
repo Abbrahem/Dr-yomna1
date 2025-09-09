@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>د. يمنى - أخصائية تغذية علاجية</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts - Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-leaf text-success me-2"></i>
+                <span class="fw-bold">د. يمنى</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">من أنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">الخدمات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">آراء العملاء</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#videos">فيديوهات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">التواصل</a>
+                    </li>
+                </ul>
+                <a href="https://wa.me/201551033657" class="btn btn-success ms-3" target="_blank">
+                    <i class="fab fa-whatsapp me-2"></i>احجز الآن
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h1 class="display-4 fw-bold mb-4">
+                        <span class="text-success">د. يمنى</span><br>
+                        <span class="typing-text">أخصائية تغذية علاجية</span>
+                    </h1>
+                    <p class="lead mb-4">
+                        نحو حياة صحية أفضل مع خطط تغذية مخصصة لك
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/201551033657" class="btn btn-success btn-lg me-3" target="_blank">
+                            <i class="fab fa-whatsapp me-2"></i>تواصل عبر واتساب
+                        </a>
+                        <a href="#services" class="btn btn-outline-success btn-lg">
+                            اكتشف الخدمات
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center" data-aos="fade-left">
+                    <div class="hero-image">
+                        <i class="fas fa-user-md hero-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="about-image text-center">
+                        <i class="fas fa-stethoscope about-icon"></i>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <h2 class="section-title mb-4">من أنا</h2>
+                    <p class="mb-4">
+                        د. يمنى، أخصائية تغذية علاجية معتمدة مع خبرة واسعة في مجال التغذية العلاجية والصحة العامة.
+                    </p>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item">
+                                <i class="fas fa-graduation-cap text-success me-3"></i>
+                                <span>مؤهل علمي متخصص</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item">
+                                <i class="fas fa-award text-success me-3"></i>
+                                <span>خبرة مهنية واسعة</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item">
+                                <i class="fas fa-heart text-success me-3"></i>
+                                <span>رعاية شخصية مخصصة</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item">
+                                <i class="fas fa-chart-line text-success me-3"></i>
+                                <span>نتائج مضمونة</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">خدماتي</h2>
+                <p class="lead">خدمات تغذية شاملة لحياة صحية أفضل</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <h4>خطط تغذية شخصية</h4>
+                        <p>خطط غذائية مخصصة حسب احتياجاتك وأهدافك الصحية</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-weight"></i>
+                        </div>
+                        <h4>متابعة إنقاص الوزن</h4>
+                        <p>برامج متابعة مستمرة لتحقيق الوزن المثالي بطريقة صحية</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-running"></i>
+                        </div>
+                        <h4>برامج غذائية للرياضيين</h4>
+                        <p>تغذية متخصصة لتحسين الأداء الرياضي والتعافي</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h4>علاج السمنة والنحافة</h4>
+                        <p>علاج متخصص لمشاكل الوزن بطرق علمية مدروسة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-5 bg-success text-white">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="100">0</h3>
+                        <p>عميل سعيد</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="5">0</h3>
+                        <p>سنوات خبرة</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="50">0</h3>
+                        <p>برنامج غذائي</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="95">0</h3>
+                        <p>نسبة النجاح %</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">آراء العملاء</h2>
+                <p class="lead">ماذا يقول عملاؤنا عن خدماتنا</p>
+            </div>
+            
+            <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="testimonial-avatar">
+                                        <i class="fas fa-user-circle"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "د. يمنى ساعدتني كثيراً في تحقيق أهدافي الصحية. البرنامج الغذائي كان مناسب جداً لحياتي اليومية."
+                                    </p>
+                                    <h5 class="testimonial-name">سارة أحمد</h5>
+                                    <div class="testimonial-rating">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="testimonial-avatar">
+                                        <i class="fas fa-user-circle"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "خدمة ممتازة ومتابعة مستمرة. فقدت 15 كيلو في 3 شهور بطريقة صحية وآمنة."
+                                    </p>
+                                    <h5 class="testimonial-name">محمد علي</h5>
+                                    <div class="testimonial-rating">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="testimonial-avatar">
+                                        <i class="fas fa-user-circle"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "أفضل أخصائية تغذية تعاملت معها. نصائحها عملية ومفيدة جداً."
+                                    </p>
+                                    <h5 class="testimonial-name">فاطمة محمد</h5>
+                                    <div class="testimonial-rating">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Series Section -->
+    <section id="videos" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">سلسلة فيديوهات</h2>
+                <p class="lead">لو انتي حامل و عايزة تنزلي وزنك بس خايفة صحتك تتأثر!</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="video-card">
+                        <div class="video-thumbnail" data-video="video1">
+                            <video class="video-preview" muted>
+                                <source src="img & vid/v1.mp4" type="video/mp4">
+                            </video>
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-overlay">
+                                <div class="video-info">
+                                    <h5>الحلقة الأولى</h5>
+                                    <p>التغذية الصحية أثناء الحمل</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="video-card">
+                        <div class="video-thumbnail" data-video="video2">
+                            <video class="video-preview" muted>
+                                <source src="img & vid/v2.mp4" type="video/mp4">
+                            </video>
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-overlay">
+                                <div class="video-info">
+                                    <h5>الحلقة الثانية</h5>
+                                    <p>كيفية إنقاص الوزن بأمان</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="video-card">
+                        <div class="video-thumbnail" data-video="video3">
+                            <video class="video-preview" muted>
+                                <source src="img & vid/v3.mp4" type="video/mp4">
+                            </video>
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-overlay">
+                                <div class="video-info">
+                                    <h5>الحلقة الثالثة</h5>
+                                    <p>نصائح عملية ووصفات صحية</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="videoModalLabel">فيديو د. يمنى</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <div class="video-container">
+                        <video id="modalVideo" class="w-100" controls>
+                            <source src="" type="video/mp4">
+                            متصفحك لا يدعم عرض الفيديو.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">تواصل معي</h2>
+                <p class="lead">ابدأ رحلتك نحو حياة صحية أفضل</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <form class="contact-form" data-aos="fade-up">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <input type="text" class="form-control" placeholder="الاسم" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <input type="email" class="form-control" placeholder="البريد الإلكتروني" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" placeholder="رقم الهاتف" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" placeholder="رسالتك" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-success btn-lg">
+                                <i class="fas fa-paper-plane me-2"></i>إرسال الرسالة
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-lg-4 text-center mb-4" data-aos="fade-up">
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp contact-icon text-success"></i>
+                        <h5>واتساب</h5>
+                        <a href="https://wa.me/201551033657" target="_blank">01551033657</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-item">
+                        <i class="fab fa-instagram contact-icon text-success"></i>
+                        <h5>إنستغرام</h5>
+                        <a href="https://www.instagram.com/diet_by_dr_yomna?igsh=ZmljbmJuZG53cjN3" target="_blank">@diet_by_dr_yomna</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope contact-icon text-success"></i>
+                        <h5>البريد الإلكتروني</h5>
+                        <a href="mailto:dr.yomna@example.com">dr.yomna@example.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 د. يمنى - أخصائية تغذية علاجية. جميع الحقوق محفوظة.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="social-links">
+                        <a href="https://wa.me/201551033657" target="_blank" class="text-white me-3">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.instagram.com/diet_by_dr_yomna?igsh=ZmljbmJuZG53cjN3" target="_blank" class="text-white">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/201551033657" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
