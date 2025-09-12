@@ -407,4 +407,81 @@ document.addEventListener('DOMContentLoaded', function() {
         revealObserver.observe(card);
     });
 
+    // Album functionality - Show More/Less Images
+    const showMoreBtn = document.getElementById('showMoreBtn');
+    const hiddenAlbumItems = document.querySelectorAll('.album-hidden');
+    let isExpanded = false;
+
+    if (showMoreBtn) {
+        showMoreBtn.addEventListener('click', function() {
+            if (!isExpanded) {
+                // Show hidden images
+                hiddenAlbumItems.forEach((item, index) => {
+                    setTimeout(() => {
+                        item.classList.add('show');
+                    }, index * 100); // Stagger the animation
+                });
+                
+                // Update button text and icon
+                this.innerHTML = '<i class="fas fa-eye-slash me-2"></i>عرض صور اقل';
+                isExpanded = true;
+                
+                // Scroll to show the new images
+                setTimeout(() => {
+                    const firstHiddenItem = document.querySelector('.album-hidden');
+                    if (firstHiddenItem) {
+                        firstHiddenItem.scrollIntoView({ 
+                            behavior: 'smooth', 
+                            block: 'center' 
+                        });
+                    }
+                }, 500);
+                
+            } else {
+                // Hide images
+                hiddenAlbumItems.forEach((item, index) => {
+                    setTimeout(() => {
+                        item.classList.remove('show');
+                    }, index * 50);
+                });
+                
+                // Update button text and icon
+                this.innerHTML = '<i class="fas fa-images me-2"></i>المزيد من الصور';
+                isExpanded = false;
+                
+                // Scroll back to the button area
+                setTimeout(() => {
+                    this.scrollIntoView({ 
+                        behavior: 'smooth', 
+                        block: 'center' 
+                    });
+                }, 300);
+            }
+        });
+    }
+
+    // Add album items to scroll reveal
+    const albumItems = document.querySelectorAll('.album-item:not(.album-hidden)');
+    albumItems.forEach(item => {
+        item.style.opacity = '0';
+        item.style.transform = 'translateY(30px)';
+        item.style.transition = 'all 0.6s ease';
+        revealObserver.observe(item);
+    });
+
+    // Add click functionality to album items (for future lightbox implementation)
+    const allAlbumItems = document.querySelectorAll('.album-item');
+    allAlbumItems.forEach(item => {
+        item.addEventListener('click', function() {
+            // Add a subtle click effect
+            this.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                this.style.transform = '';
+            }, 150);
+            
+            // Here you can add lightbox functionality in the future
+            console.log('Album item clicked:', this.querySelector('.album-info h5').textContent);
+        });
+    });
+
 });
