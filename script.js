@@ -120,7 +120,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const whatsappMessage = `مرحباً د. يمنى،%0A%0Aاسمي: ${name}%0Aالبريد الإلكتروني: ${email}%0Aرقم الهاتف: ${phone}%0A%0Aالرسالة:%0A${message}`;
             
             // Open WhatsApp
-            window.open(`https://wa.me/201551033657?text=${whatsappMessage}`, '_blank');
+            window.open(`https://wa.me/201055749415?text=${whatsappMessage}`, '_blank');
             
             // Show success message
             showNotification('تم إرسال رسالتك بنجاح! سيتم توجيهك إلى واتساب.', 'success');
